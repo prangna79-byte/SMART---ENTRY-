@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<div class="card p-4"><h3>Entry pass</h3><h4>{{ guest.event.name }}</h4><p>{{ guest.name }} · {{ guest.category }}</p><p>Pass ID: {{ guest.pass_id }}</p><p class="text-muted">This page is informational only. A gate operator must scan the QR through the authenticated scanner for entry verification.</p></div>{% endblock %}

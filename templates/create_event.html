@@ -1,0 +1,5 @@
+{% extends "base.html" %}{% block content %}<h2>Create a school event</h2><div class="card p-4 col-lg-7"><form method="post"><input type="hidden" name="csrf_token" value="{{ csrf_token() }}">
+<label class="form-label">Event name</label><input class="form-control mb-3" name="name" placeholder="Annual Function 2026" required>
+<label class="form-label">Event date</label><input class="form-control mb-3" type="date" name="event_date" required>
+<label class="form-label">Venue</label><input class="form-control mb-3" name="venue" placeholder="School Auditorium">
+<button class="btn btn-primary">Create event</button></form></div>{% endblock %}
